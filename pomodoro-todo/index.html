@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pomodoro + Todo Kilat</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <h1>Pomodoro + Todo Kilat</h1>
+      <p class="subtitle">Fokus 25 menit, istirahat 5 menit, selesaikan tugas.</p>
+    </header>
+
+    <section class="timer-card">
+      <div class="mode-tabs">
+        <button class="mode-btn active" data-mode="focus">Fokus</button>
+        <button class="mode-btn" data-mode="short">Istirahat Pendek</button>
+        <button class="mode-btn" data-mode="long">Istirahat Panjang</button>
+      </div>
+
+      <div class="clock" id="clock">25:00</div>
+
+      <div class="timer-controls">
+        <button id="startPauseBtn" class="btn primary">Mulai</button>
+        <button id="resetBtn" class="btn">Reset</button>
+      </div>
+
+      <div class="stats">
+        <span>🍅 Sesi selesai hari ini: <strong id="sessionCount">0</strong></span>
+      </div>
+    </section>
+
+    <section class="todo-card">
+      <h2>Daftar Tugas</h2>
+      <form id="todoForm" class="todo-form">
+        <input type="text" id="todoInput" placeholder="Tulis tugas baru..." autocomplete="off" required>
+        <button type="submit" class="btn primary">Tambah</button>
+      </form>
+      <ul id="todoList" class="todo-list"></ul>
+      <p class="empty-hint" id="emptyHint">Belum ada tugas. Tambahkan satu di atas!</p>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
